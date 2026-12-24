@@ -18,7 +18,7 @@ Chaque pull request est relue par un autre membre : Imane relit Emir, Emir relit
 | Période       | Objectif                                                                                         | Qui    | Réel |
 |---------------|--------------------------------------------------------------------------------------------------|--------|------|
 | 16 - 18/12    | Mise en place : formulaire, dépôt GitHub, README, les 4 fichiers .h, issues. **JALON 1 (18/12)** | Tous   |      |
-| 19 - 23/12    | Version minimale de chaque module sur sa branche, à son rythme entre les partiels.               | Chacun |      |
+| 19 - 23/12    | Version minimale de chaque module sur sa branche, à son rythme.                                  | Chacun |      |
 | 24 - 25/12    | Pause.                                                                                           | -      |      |
 | 26 - 27/12    | Assemblage des modules, première vente complète, version v0.5 étiquetée. **JALON 2 (27/12)**     | Tous   |      |
 | 28 - 30/12    | Code complet de chaque module.                                                                   | Chacun |      |
