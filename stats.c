@@ -11,7 +11,7 @@ void stats_init(Stats *s)
     if (s == NULL) {
         printf("Erreur : statistiques indisponibles.\n");
         return;
-    }
+    } 
 
     /* Les lignes representent les jours, les colonnes les boissons. */
     for (jour = 0; jour < NB_JOURS; jour++) {
