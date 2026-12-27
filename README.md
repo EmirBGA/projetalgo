@@ -2,6 +2,16 @@
 
 Jalon 1 : équipe, rôles, modules et planning - ISEN 1 - Algorithmique et langage C - Décembre 2026
 
+## Compiler et utiliser
+
+```
+make               (compile le programme)
+./distributeur     (lance le programme)
+make clean         (supprime les fichiers compilés)
+```
+
+Au démarrage, saisir le fond de caisse, les stocks et le code propriétaire. Menu : 1 à 5 pour une boisson, 6 bilan du jour, 7 bilan de la semaine, 8 état de la caisse (code), 9 menu propriétaire (code).
+
 ## Équipe, rôles et répartition du travail
 
 | Membre | Module                | Rôle                   | Travail principal                                                                     |
