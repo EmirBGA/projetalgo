@@ -28,4 +28,4 @@ Chaque pull request est relue par un autre membre : Imane relit Emir, Emir relit
 
 ## Utilisation de l'IA
 
-Une IA (Claude) a aidé à préparer le planning, le README, les fichiers .h, caisse.c et test_caisse.c. Nous relisons et expliquons tout ce qui est gardé dans le projet.
+Nous avons utilisé une IA (Claude) comme aide : organisation du projet, README, fichiers .h et première version de certains modules et de leurs tests. Nous avons ensuite assemblé le tout, et chacun doit pouvoir expliquer son module.
